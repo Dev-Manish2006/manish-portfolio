@@ -12,7 +12,6 @@ import rateLimit from "express-rate-limit";
 import nodemailer from "nodemailer";
 
 const app = express();
-app.set("trust proxy", 1);
 const PORT = process.env.PORT || 5000;
 
 app.disable("x-powered-by");

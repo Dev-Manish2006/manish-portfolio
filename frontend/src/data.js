@@ -1,5 +1,4 @@
-// Replace placeholder URLs with your real profiles and project links.
-// Empty URLs keep the related buttons disabled rather than inventing destinations.
+
 export const profile = {
   name: "Manish Kumar Chaurasiya",
   email: "mkofficial9589@gmail.com",
@@ -14,16 +13,23 @@ export const projects = [
     name: "SecureBank",
     type: "Full-stack banking application",
     summary:
-      "A full-stack banking application for creating accounts, managing balances, transferring funds and tracking transaction history.",
+      "A full-stack banking application that allows users to manage accounts, balances, fund transfers and transaction history securely.",
     details: [
-      "Account creation, deposits, withdrawals, transfers and transaction history.",
-      "JWT authentication and role-based customer/admin protected routes.",
-      "Password reset and change-password flows.",
-      "REST APIs with Helmet, CORS, rate limiting and structured error handling.",
+      "Implemented account creation, deposits, withdrawals, fund transfers and transaction history.",
+      "Added JWT authentication and role-based access control for customer and admin routes.",
+      "Developed password reset and change-password functionality.",
+      "Built secure REST APIs using Helmet, CORS, rate limiting and structured error handling.",
     ],
-    stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
-    github: "",
-    demo: "",
+    stack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/Dev-Manish2006/SecureBank",
+    demo: "https://securebank-2-kv7p.onrender.com/",
     accent: "violet",
     icon: "bank",
   },
@@ -31,29 +37,41 @@ export const projects = [
     name: "AI-Based Accident Prediction System",
     type: "AI + full-stack web application",
     summary:
-      "A system designed to analyze historical accident, road, weather and traffic data to identify high-risk locations.",
+      "A machine-learning project designed to analyze accident, road, weather and traffic data to identify potential high-risk locations.",
     details: [
-      "Machine-learning predictions for accident risk levels.",
-      "Safety insights intended to support proactive accident prevention.",
-      "Dashboard concept for accident-prone areas, prediction results and risk-based recommendations.",
+      "Developed a prototype to predict accident risk levels using machine-learning models.",
+      "Designed risk insights to support proactive road-safety planning.",
+      "Planned an interactive dashboard for accident-prone areas, prediction results and risk-based recommendations.",
     ],
-    stack: ["Python", "Machine Learning", "React.js", "Node.js"],
-    github: "",
+    stack: [
+      "Python",
+      "Machine Learning",
+      "React.js",
+      "Node.js",
+    ],
+    github: "https://github.com/Dev-Manish2006/AI-Accident-Prediction",
     demo: "",
     accent: "cyan",
     icon: "activity",
   },
   {
-    name: "MeshLink",
-    type: "Offline emergency & women-safety communication",
+    name: "AI-Powered Digital Platform for Cultural Tourism in Sikkim",
+    type: "AI-powered cultural tourism platform",
     summary:
-      "An internet-independent communication concept for exchanging emergency messages when network connectivity is low or unavailable.",
+      "Developing a digital platform to promote Sikkim's cultural tourism and preserve its monastic heritage through technology.",
     details: [
-      "Bluetooth and Wi-Fi Direct-based nearby device communication and message relay.",
-      "Firebase integration for online synchronization and emergency data management.",
-      "Hybrid offline-first communication architecture.",
+      "Integrating Gemini AI for chatbot assistance and personalized travel planning.",
+      "Building monastery discovery and heritage information features.",
+      "Implementing interactive maps and multilingual support.",
+      "Developing secure authentication, role-based access and an admin verification system.",
     ],
-    stack: ["React.js", "Node.js", "Firebase", "Bluetooth", "Wi-Fi Direct"],
+    stack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Gemini AI",
+    ],
     github: "",
     demo: "",
     accent: "orange",
@@ -62,10 +80,45 @@ export const projects = [
 ];
 
 export const skillGroups = [
-  { title: "Languages & Databases", skills: ["Java", "JavaScript", "Python", "SQL", "MongoDB"] },
-  { title: "Web Development", skills: ["React.js", "Next.js", "Tailwind CSS", "Node.js", "Express.js"] },
-  { title: "Tools & Platforms", skills: ["Git", "GitHub", "VS Code", "Postman", "Render", "Docker", "Firebase"] },
-  { title: "Strengths", skills: ["Leadership", "Adaptability", "Teamwork", "Problem solving"] },
+  {
+    title: "Languages & Databases",
+    skills: ["Java", "JavaScript", "Python", "MongoDB", "SQL"],
+  },
+  {
+    title: "Web Development",
+    skills: [
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+    ],
+  },
+  {
+    title: "Computer Science Fundamentals",
+    skills: ["DSA", "Computer Networking", "DBMS", "OOP"],
+  },
+  {
+    title: "Tools & Platforms",
+    skills: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Postman",
+      "Render",
+      "Docker",
+      "Firebase",
+    ],
+  },
+  {
+    title: "Strengths",
+    skills: [
+      "Leadership",
+      "Adaptability",
+      "Teamwork",
+      "Problem Solving",
+    ],
+  },
 ];
 
 export const education = [
@@ -93,11 +146,12 @@ export const certificates = [
   "DSA in Java",
   "Core Java — Infosys",
   "Programming in Java — NPTEL",
+  "Data Analytics Internship at Bluestock",
   "Soft Skill and Development — NPTEL",
 ];
 
 export const achievements = [
-  "Participated in Smart India Hackathon (SIH) 2025 and SIH 2026.",
-  "Cleared internal hackathon rounds for Smart India Hackathon in multiple editions.",
-  "Participated in 3+ college-level hackathons, developing and presenting technology solutions under time constraints.",
+  "Participated in Smart India Hackathon (SIH) 2025 and SIH 2026, contributing to technology solutions for real-world problem statements.",
+  "Successfully completed a Data Analytics Internship at Bluestock Fintech and received an internship certificate.",
+  "Participated in 3+ college-level hackathons, building and presenting technology solutions under time constraints.",
 ];
